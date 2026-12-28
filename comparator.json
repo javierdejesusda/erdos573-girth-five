@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos573.family_lower_bound",
+    "Erdos573.frequently_lower_bound",
+    "Erdos573.limsup_lower_bound",
+    "Erdos573.constant_gt"
+  ],
+  "definition_names": ["Erdos573.cycleExtremalNumber"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
