@@ -1,0 +1,59 @@
+== hashes
+8cfefc1f572aed31e22b3567669cef94b986699625be74c9db58c2dbec1028dd  Challenge.lean
+fb17ddb67015b13135579740cf0024aa9197a3bbcbea379cf2df10c50685cff2  Erdos573Pencil.lean
+ac212f3676ede574fb63cb4760d50556f4416045f796fd323eab714fb7f8b7a2  Solution.lean
+d4c30ec4df5e43d478ecf7810e9deae824e0ccd71bbb275b9bc6b4f5539d20a6  Erdos573Pencil/Algebra.lean
+765d51c594dfc51dfe805d309c5534423b3d6e6a5e4c53f3464e2282711cca84  Erdos573Pencil/Counting.lean
+fceaed7f095c4132f6d8c4b4ffbf0d87111f573ace8f6e28a69efe6ed562e1e4  Erdos573Pencil/Edges.lean
+241580cf702235ee4ac124c207898c77dcb058d4c02230a4e8247641fe278b6d  Erdos573Pencil/Family.lean
+e3edcbf9c4c093bfff467897539fb90cd191f6e04b6bec7532845e8b5b73688a  Erdos573Pencil/Graph.lean
+03f21f9527a8d1efa42ac3780c9180a59df559399c3759e0405b2476d0504a93  lake-manifest.json
+8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a  lean-toolchain
+== source scan (Challenge.lean has sorry by design)
+SCAN_EXIT=1 (1 = no match)
+== axioms
+'Erdos573.family_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos573.frequently_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos573.limsup_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos573.constant_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+AX_EXIT=0
+== control: Challenge must show sorryAx
+'Erdos573.family_lower_bound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Erdos573.frequently_lower_bound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Erdos573.limsup_lower_bound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Erdos573.constant_gt' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+== statements and the definition, fully elaborated
+exit=0
+12713 ~/scratch/Solution.type
+exit=0
+12713 ~/scratch/Challenge.type
+STATEMENTS_SAME
+== exports
+-rw-rw-r-- 1 user user  73535685 Dec 28 18:33 ~/scratch/Challenge.full.ndjson
+-rw-rw-r-- 1 user user 256187900 Dec 28 18:34 ~/scratch/Solution.full.ndjson
+b42c48d2923a277377b4f3474621c21a46f8eb433f6772a2ad953204f7aeee26  ~/scratch/Solution.full.ndjson
+3e8c4829693c30999d5461c9f030444d7f38c8c25c9f5c91f9757dbb360f813d  ~/scratch/Challenge.full.ndjson
+== kernels on the full export
+nanoda exit=0 | 
+con-leche exit=0 | con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file) con-leche: accepted 38155 declarations (--verified) 
+con-ron exit=0 | con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file) con-ron: accepted 38155 declarations (--verified) 
+leanchecker-paranoid exit=0 | 
+lean4lean exit=0 | checked 38156 declarations 
+== controls, all must fail
+nanoda-sorry exit=1 |  run with `-h` or `--help` for help 
+nanoda-bad exit=101 | thread 'main' (11080) panicked at src/tc.rs:173:26: A thread in `check_all_declars` panicked while being joined: Any { .. } 
+con-ron-bad exit=1 | con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file) con-ron: rejected: type mismatch in declaration [at thm String.mk._proof_1, fold position 38183] (--verified) t=18.206s 
+== comparator from exports (its kernel stage needs bwrap)
+error: `lake comparator` needs `bwrap` to sandbox the code it checks, and it was not found.
+
+  Install `bubblewrap` from your distribution and put `bwrap` on PATH, or set
+  COMPARATOR_BWRAP to its full path. It needs either unprivileged user
+  namespaces or a `bwrap` installed setuid root, which is how distributions
+  that disable them ship it.
+COMP_EXIT=2
+== comparator control: Challenge as solution, must fail on sorryAx
+  COMPARATOR_BWRAP to its full path. It needs either unprivileged user
+  namespaces or a `bwrap` installed setuid root, which is how distributions
+  that disable them ship it.
+COMP_CONTROL_EXIT=2
+CHECK_DONE

@@ -1,0 +1,11 @@
+⚠ [8934/8941] Replayed Challenge
+warning: Challenge.lean:22:8: declaration uses `sorry`
+warning: Challenge.lean:29:8: declaration uses `sorry`
+warning: Challenge.lean:36:8: declaration uses `sorry`
+warning: Challenge.lean:43:8: declaration uses `sorry`
+✔ [8936/8941] Built Erdos573Pencil.Edges (5.1s)
+✔ [8937/8941] Built Erdos573Pencil.Family (4.1s)
+✔ [8938/8941] Built Erdos573Pencil (3.1s)
+✔ [8940/8941] Built Solution (3.4s)
+Build completed successfully (8941 jobs).
+BUILD_EXIT=0
