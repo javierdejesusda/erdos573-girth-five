@@ -1,6 +1,6 @@
 # Check of the Lean proof
 
-Run on 2026-12-28 on a temporary Linux machine, for the files whose hashes are at the top of `chk.log` and `controls.log`. `python check_hashes.py` compares them with the files in this repository. In the logs the home folder is shortened to `~` and the user name is replaced.
+Run on 2026-12-28 on a temporary Linux machine, for the files whose hashes are at the top of `chk.log` and `controls.log`. `python lean-check/check_hashes.py` compares them with the files in this repository. `setup.sh` installs the toolchain. The scripts use the folders of that machine. In the logs the home folder is shortened to `~` and the user name is replaced.
 
 | Check | Script, log | Result |
 | --- | --- | --- |
@@ -9,7 +9,7 @@ Run on 2026-12-28 on a temporary Linux machine, for the files whose hashes are a
 | statements and `cycleExtremalNumber`, fully elaborated, `Solution` against `Challenge` | same | identical |
 | `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche`, `con-ron` on the full export | same | all accept |
 | control: the proof of `limsup_lower_bound` replaced by its statement | `controls.sh`, `controls.log` | all five checkers reject the export |
-| control: `Challenge` export (`sorryAx`) | `check.sh`, `chk.log` | rejected by `nanoda`, the only one tested |
+| control: `Challenge` export (`sorryAx`) | `check.sh`, `comp.sh`, `chk.log`, `comp.log` | rejected by `nanoda` and `lake comparator`, the two tested |
 | control: `1.0085` changed to `1.0084` in the challenge | `controls.sh`, `controls.log` | `lake comparator` refuses: statements do not match |
 | `lake comparator` from exports | `comp.sh`, `comp.log` | statement and axiom stage passes; kernel stage does not run |
 

@@ -82,6 +82,6 @@ The Lean proof builds the same kind of graph as PROOF.md, with these changes:
 Apache License 2.0, see [LICENSE](LICENSE). The definition `cycleExtremalNumber` is the one of
 [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/573.lean),
 also used in [miraleung/formal-conjectures-proofs](https://github.com/miraleung/formal-conjectures-proofs/tree/main/erdos-573)
-(both Apache License 2.0). The rest of the Lean code was written for this repository.
+(both Apache License 2.0; Copyright 2026 The Formal Conjectures Authors and Mira Leung). The rest of the Lean code was written for this repository.
 
 Author: Javier De Jesus.
